@@ -1,6 +1,7 @@
-# Blender AI Studio Agent
+# 
 
-Generate Blender scenes from natural language prompts using **Ollama**, a lightweight Blender add-on, and a separate FastAPI AI server.
+
+Generate Blender scenes from natural language prompts using **Ollama**, a lightweight Blender add-on, and a separate FastAPI AI server..
 
 Created by **Induwara Kannangara**  
 GitHub: [@Thenuka22](https://github.com/Thenuka22)  
